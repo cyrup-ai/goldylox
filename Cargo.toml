@@ -30,7 +30,7 @@ crossbeam-epoch = "0.9.18"
 uuid = { version = "1.18.1", features = ["v4"] }
 parking_lot = "0.12.4"
 arc-swap = "1.7.1"
-rand = "0.9.2"
+rand = "0.9.3"
 
 # SIMD and performance optimizations
 rayon = "1.11.0"
